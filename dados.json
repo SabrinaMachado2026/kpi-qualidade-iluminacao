@@ -7479,7 +7479,41 @@
         "tub": 0,
         "pct": 90.5
       }
+    },
+    "09/12": {
+      "Ana Paula Assmann": {
+        "t": 26,
+        "apr": 26,
+        "rep": 0,
+        "pot": 0,
+        "tub": 0,
+        "pct": 123.8
+      },
+      "Jaqueline Reimundo": {
+        "t": 22,
+        "apr": 22,
+        "rep": 0,
+        "pot": 0,
+        "tub": 0,
+        "pct": 104.8
+      },
+      "Marileia Goettems": {
+        "t": 24,
+        "apr": 24,
+        "rep": 0,
+        "pot": 20,
+        "tub": 4,
+        "pct": 114.3
+      },
+      "Reinaldis Farinas": {
+        "t": 21,
+        "apr": 21,
+        "rep": 0,
+        "pot": 0,
+        "tub": 0,
+        "pct": 100.0
+      }
     }
   },
-  "ultima_atualizacao": "09/12/2026 16:37"
+  "ultima_atualizacao": "10/12/2026 10:47"
 }
