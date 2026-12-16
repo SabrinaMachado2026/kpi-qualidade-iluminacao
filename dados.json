@@ -7558,12 +7558,12 @@
     },
     "14/12": {
       "Augusto Casalli": {
-        "t": 10,
-        "apr": 10,
+        "t": 3,
+        "apr": 3,
         "rep": 0,
         "pot": 1,
-        "tub": 9,
-        "pct": 47.6
+        "tub": 2,
+        "pct": 14.3
       },
       "Hanikeli Teodoro": {
         "t": 10,
@@ -7574,12 +7574,12 @@
         "pct": 47.6
       },
       "Jaqueline Reimundo": {
-        "t": 12,
-        "apr": 12,
+        "t": 9,
+        "apr": 9,
         "rep": 0,
         "pot": 0,
         "tub": 0,
-        "pct": 57.1
+        "pct": 42.9
       },
       "Junior Cezar Schwerz": {
         "t": 2,
@@ -7598,20 +7598,20 @@
         "pct": 4.8
       },
       "Marileia Goettems": {
+        "t": 20,
+        "apr": 20,
+        "rep": 0,
+        "pot": 14,
+        "tub": 6,
+        "pct": 95.2
+      },
+      "Reinaldis Farinas": {
         "t": 4,
         "apr": 4,
         "rep": 0,
-        "pot": 4,
-        "tub": 0,
-        "pct": 19.0
-      },
-      "Reinaldis Farinas": {
-        "t": 24,
-        "apr": 24,
-        "rep": 0,
         "pot": 0,
         "tub": 0,
-        "pct": 114.3
+        "pct": 19.0
       }
     },
     "15/12": {
@@ -7649,5 +7649,5 @@
       }
     }
   },
-  "ultima_atualizacao": "16/12/2026 12:56"
+  "ultima_atualizacao": "16/12/2026 12:58"
 }
