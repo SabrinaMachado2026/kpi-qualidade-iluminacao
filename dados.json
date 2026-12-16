@@ -6530,12 +6530,12 @@
     },
     "10/11": {
       "Ana Paula Assmann": {
-        "t": 36,
-        "apr": 36,
+        "t": 9,
+        "apr": 9,
         "rep": 0,
         "pot": 0,
         "tub": 0,
-        "pct": 171.4
+        "pct": 42.9
       },
       "Augusto Casalli": {
         "t": 15,
@@ -6554,12 +6554,12 @@
         "pct": 9.5
       },
       "Hanikeli Teodoro": {
-        "t": 4,
-        "apr": 4,
+        "t": 5,
+        "apr": 5,
         "rep": 0,
         "pot": 0,
         "tub": 0,
-        "pct": 19.0
+        "pct": 23.8
       },
       "Jaqueline Reimundo": {
         "t": 23,
@@ -7683,5 +7683,5 @@
       }
     }
   },
-  "ultima_atualizacao": "16/12/2026 16:09"
+  "ultima_atualizacao": "16/12/2026 18:50"
 }
