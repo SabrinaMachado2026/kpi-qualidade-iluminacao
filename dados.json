@@ -7707,7 +7707,33 @@
         "tub": 0,
         "pct": 90.5
       }
+    },
+    "17/12": {
+      "Jaqueline Tais Reimundo": {
+        "t": 5,
+        "apr": 5,
+        "rep": 0,
+        "pot": 5,
+        "tub": 0,
+        "pct": 23.8
+      },
+      "Marileia Goettems": {
+        "t": 27,
+        "apr": 27,
+        "rep": 0,
+        "pot": 16,
+        "tub": 10,
+        "pct": 128.6
+      },
+      "Reinaldis Farinas": {
+        "t": 16,
+        "apr": 16,
+        "rep": 0,
+        "pot": 0,
+        "tub": 0,
+        "pct": 76.2
+      }
     }
   },
-  "ultima_atualizacao": "17/12/2026 10:59"
+  "ultima_atualizacao": "18/12/2026 12:44"
 }
